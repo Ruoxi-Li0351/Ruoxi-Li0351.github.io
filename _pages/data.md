@@ -12,6 +12,4 @@ author_profile: true
 5. <a href="https://kimballmartin.github.io/career-ad.html">Some Career Advice for Postdocs and Grad Students</a>/<a href="https://www.angelagibney.org/the-ec-by-topic/">Collections of the early career suggestions</a>
 
 ### Conferences in the Future (I may attend)
-1. <a href="https://www.ams.org/meetings/sectional/2335_program_ss32.html">AMS Special Session on Pure mathematics adjacent to topological quantum field theories</a>, Arizona State University, Tempe, AZ, USA, November 7-8, 2026.
-2. <a href="https://sites.google.com/a/wagsymposium.org/current/utah-fall-2026?authuser=0">Western Algebraic Geometry Symposium</a>, University of Utah, Salt Lake City, UT, USA, December 4-6, 2026.
-3. <a href="https://www.slmath.org/workshops/1171">Enumerative Aspects of Tropical Geometry</a>, SLMath, Berkeley, CA, USA, December 6-10, 2027.
+1. <a href="https://www.slmath.org/workshops/1171">Enumerative Aspects of Tropical Geometry</a>, SLMath, Berkeley, CA, USA, December 6-10, 2027.
