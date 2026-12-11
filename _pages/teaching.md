@@ -7,12 +7,17 @@ author_profile: true
 
 I have taught a variety of undergraduate mathematics courses. Current courses and previous teaching experience are listed below.
 
-### Current Courses (Fall 2026)
-1. Introduction to Discrete Structures (MATH 11)
+### Future Courses (Winter 2027)
+1. Precalculus: An Introduction to Functions I (MATH 6A)
 
-2. Calculus for Business (MATH 22)
+2. Introduction to Discrete Structures (MATH 11)
 
 Students enrolled in these courses should consult <a href="https://canvas.ucr.edu/">Canvas (e-Learn)</a> for announcements, assignments, course materials, and grades.
+### University of California, Riverside 2026-Present
+### Instructor
+Introduction to Discrete Structures (MATH 11), Fall 2026
+
+Calculus for Business (MATH 22), Fall 2026
 ### University of Pittsburgh 2019-2026
 ### Instructor
 Differential Equations (MATH 0290), Summer 2024
