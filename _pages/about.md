@@ -9,9 +9,9 @@ redirect_from:
 ---
 - I'm a Math Fellow at the University of California, Riverside, mentored by Professor <a href="https://tomgannon.github.io">Tom Gannon</a>. I received my Ph.D. from the University of Pittsburgh in 2026, under the guidance of Professor <a href="https://sites.pitt.edu/~fedorov/">Roman Fedorov</a>.
 
-- My research focuses on algebraic geometry and representation theory. More specifically, I am interested in moduli stacks of Higgs bundles and bundles with connections, character varieties, and moduli spaces of quiver representations. Recently, I have also become interested in questions surrounding symplectic resolutions.
+- My research focuses on algebraic geometry and representation theory. More specifically, I am interested in moduli stacks of Higgs bundles and bundles with connections, character varieties, and moduli spaces of quiver representations. Recently, I have become interested in symplectic resolutions and their noncommutative analogues, particularly noncommutative crepant resolutions (NCCRs).
 
-- In Fall 2026, I will be teaching Math 11: Introduction to Discrete Structures and Math 22: Calculus for Business.
+- In Winter 2027, I will be teaching MATH 6A: Precalculus: An Introduction to Functions I and Math 11: Introduction to Discrete Structures.
 ### Upcoming Event:
 
 
