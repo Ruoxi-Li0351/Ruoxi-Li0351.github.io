@@ -4,7 +4,7 @@ title: "Research"
 permalink: /research/
 author_profile: true
 ---
-My research focuses on algebraic geometry and representation theory. More specifically, I am interested in moduli stacks of Higgs bundles and bundles with connections, character varieties, and moduli spaces of quiver representations. Recently, I have also become interested in questions surrounding symplectic resolutions.
+My research focuses on algebraic geometry and representation theory. More specifically, I am interested in moduli stacks of Higgs bundles and bundles with connections, character varieties, and moduli spaces of quiver representations. Recently, I have become interested in symplectic resolutions and their noncommutative analogues, particularly noncommutative crepant resolutions (NCCRs).
 
 You can find my papers on <a href="https://arxiv.org/a/li_r_8.html" target="_blank">arXiv</a> and <a href="https://scholar.google.com/citations?hl=en&user=YULUlSIAAAAJ&view_op=list_works&sortby=pubdate" target="_blank">Google Scholar</a>.
 ### Publications and Preprints
