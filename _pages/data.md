@@ -13,4 +13,7 @@ author_profile: true
 
 ### Conferences in the Future (I may attend)
 1. <a href="https://franksottile.github.io/conferences/TAGS27/index.html">Texas Algebraic Geometry Symposium</a>, Texas A&M University, College Station, Texas, USA, April 16–18, 2027.
-2. <a href="https://www.slmath.org/workshops/1171">Enumerative Aspects of Tropical Geometry</a>, SLMath, Berkeley, CA, USA, December 6-10, 2027.
+2. <a href="https://www.math.ucla.edu/~jmoraga/JapanCalifornia2027#contact">Japan–California
+Algebraic Geometry
+Meeting</a>, Los Angeles, CA, USA, March 22–26, 2027.
+3. <a href="https://www.slmath.org/workshops/1171">Enumerative Aspects of Tropical Geometry</a>, SLMath, Berkeley, CA, USA, December 6-10, 2027.
