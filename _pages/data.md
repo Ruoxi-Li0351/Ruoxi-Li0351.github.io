@@ -18,5 +18,7 @@ Algebraic Geometry Meeting</a>, Los Angeles, CA, USA, March 22–26, 2027.
 3. <a href="https://www.esi.ac.at/events/e621/">Workshop on Moduli Spaces of Sheaves, Enumerative Geometry, and Geometric Representation Theory</a>, University of Vienna, Austria, April 12-16, 2027.
 4. <a href="https://franksottile.github.io/conferences/TAGS27/index.html">Texas Algebraic Geometry Symposium</a>, Texas A&M University, College Station, Texas, USA, April 16–18, 2027.
 5. <a href="https://www.mfo.de/www/activity/2721">Interactions between Algebraic Geometry and Noncommutative Algebra</a>, Mathematisches Forschungsinstitut Oberwolfach, Germany, May 23-28, 2027.
-6. <a href="https://sites.google.com/view/higgs-bundles-geometry/home?authuser=0">Higgs Bundles and Geometry On the occasion of Peter Gothen's 60th birthday</a>, University of Porto, Porto, Portugal, June 28 – July 2, 2027.
-7. <a href="https://www.slmath.org/workshops/1171">Enumerative Aspects of Tropical Geometry</a>, SLMath, Berkeley, CA, USA, December 6-10, 2027.
+6. <a href="https://sites.google.com/view/vbac-2027/home-page">VBAC 2027 - Interactions in the Geometry of Moduli Spaces</a>, ICTP, Trieste, Italy, May 23-28, 2027.
+7. <a href="https://sites.google.com/view/higgs-bundles-geometry/home?authuser=0">Higgs Bundles and Geometry On the occasion of Peter Gothen's 60th birthday</a>, University of Porto, Porto, Portugal, June 28 – July 2, 2027.
+8. <a href="https://sites.google.com/view/agatoxford2027/home?authuser=0">Moduli Spaces and Counting Invariants</a>, University of Oxford, United Kingdom, June 28 – July 2, 2027.
+9. <a href="https://www.slmath.org/workshops/1171">Enumerative Aspects of Tropical Geometry</a>, SLMath, Berkeley, CA, USA, December 6-10, 2027.
