@@ -11,7 +11,7 @@ You can find my papers on <a href="https://arxiv.org/a/li_r_8.html" target="_bla
 <ol reversed start="3">
   <li>Invariant algebraic connections on connected reductive groups (joint with <a href="https://sites.google.com/view/rudrendrakashyap/home" target="_blank">Rudrendra Kashyap</a>). <strong>Algebras and Representation Theory</strong>. [<a href="https://doi.org/10.1007/s10468-026-10423-3" target="_blank">Journal</a>]. [<a href="https://arxiv.org/abs/2601.10934" target="_blank">arXiv: 2601.10934</a>].</li>
   <li>Motivic classes of stacks in finite characteristic and applications to stacks of Higgs bundles. Submitted. [<a href="https://arxiv.org/abs/2509.09861" target="_blank">arXiv: 2509.09861</a>].</li>
-  <li>Explicit formulas for mixed Hodge polynomials of character varieties of nilpotent groups (join with <a href="https://sites.google.com/view/singh-rahul/home" target="_blank">Rahul Singh</a>). <strong>Asian Journal of Mathematics</strong>. [<a href="https://link.intlpress.com/JDetail/2131094697518284801" target="_blank">Journal</a>]. [<a href="https://arxiv.org/abs/2410.10008" target="_blank">arXiv: 2410.10008</a>].</li>
+  <li>Explicit formulas for mixed Hodge polynomials of character varieties of nilpotent groups (joint with <a href="https://sites.google.com/view/singh-rahul/home" target="_blank">Rahul Singh</a>). <strong>Asian Journal of Mathematics</strong>. [<a href="https://link.intlpress.com/JDetail/2131094697518284801" target="_blank">Journal</a>]. [<a href="https://arxiv.org/abs/2410.10008" target="_blank">arXiv: 2410.10008</a>].</li>
 </ol>
 
 ### Work in Progress
