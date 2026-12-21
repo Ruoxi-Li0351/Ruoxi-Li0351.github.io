@@ -39,7 +39,7 @@ author_profile: true
 <table class="pl-table">
 <thead><tr><th>Rank</th><th class="team">Team</th><th>PL</th><th>W</th><th>D</th><th>L</th><th>GD</th><th>PTS</th></tr></thead>
 <tbody>
-<tr class="ucl "><td class="pl-rank">1</td><td class="team">Arsenal</td><td>15</td><td>10</td><td>4</td><td>1</td><td>13</td><td class="pl-pts">34</td></tr>
+<tr class="ucl "><td class="pl-rank">1</td><td class="team">Arsenal</td><td>16</td><td>11</td><td>4</td><td>1</td><td>14</td><td class="pl-pts">37</td></tr>
 <tr class="ucl "><td class="pl-rank">2</td><td class="team">Manchester City</td><td>16</td><td>9</td><td>4</td><td>3</td><td>11</td><td class="pl-pts">31</td></tr>
 <tr class="ucl "><td class="pl-rank">3</td><td class="team">Brighton and Hove Albion</td><td>16</td><td>9</td><td>3</td><td>4</td><td>21</td><td class="pl-pts">30</td></tr>
 <tr class="ucl "><td class="pl-rank">4</td><td class="team">Liverpool</td><td>16</td><td>8</td><td>5</td><td>3</td><td>7</td><td class="pl-pts">29</td></tr>
@@ -58,7 +58,7 @@ author_profile: true
 <tr class=" "><td class="pl-rank">17</td><td class="team">Fulham</td><td>16</td><td>2</td><td>7</td><td>7</td><td>-8</td><td class="pl-pts">13</td></tr>
 <tr class="rel "><td class="pl-rank">18</td><td class="team">Crystal Palace</td><td>16</td><td>3</td><td>3</td><td>10</td><td>-16</td><td class="pl-pts">12</td></tr>
 <tr class="rel "><td class="pl-rank">19</td><td class="team">Ipswich Town</td><td>16</td><td>3</td><td>3</td><td>10</td><td>-17</td><td class="pl-pts">12</td></tr>
-<tr class="rel highlight"><td class="pl-rank">20</td><td class="team">Manchester United</td><td>15</td><td>2</td><td>5</td><td>8</td><td>-13</td><td class="pl-pts">11</td></tr>
+<tr class="rel highlight"><td class="pl-rank">20</td><td class="team">Manchester United</td><td>16</td><td>2</td><td>5</td><td>9</td><td>-14</td><td class="pl-pts">11</td></tr>
 </tbody></table>
 <div class="pl-legend">
 <span class="pl-key"><span class="pl-dot pl-dot-ucl"></span>UEFA Champions League</span>
