@@ -45,11 +45,11 @@ author_profile: true
 <tr class="ucl "><td class="pl-rank">4</td><td class="team">Liverpool</td><td>16</td><td>8</td><td>5</td><td>3</td><td>7</td><td class="pl-pts">29</td></tr>
 <tr class="ucl "><td class="pl-rank">5</td><td class="team">Leeds United</td><td>16</td><td>7</td><td>6</td><td>3</td><td>10</td><td class="pl-pts">27</td></tr>
 <tr class="uel "><td class="pl-rank">6</td><td class="team">Brentford</td><td>16</td><td>6</td><td>7</td><td>3</td><td>12</td><td class="pl-pts">25</td></tr>
-<tr class="uecl "><td class="pl-rank">7</td><td class="team">Newcastle United</td><td>16</td><td>7</td><td>4</td><td>5</td><td>4</td><td class="pl-pts">25</td></tr>
-<tr class=" "><td class="pl-rank">8</td><td class="team">Hull City</td><td>16</td><td>6</td><td>6</td><td>4</td><td>6</td><td class="pl-pts">24</td></tr>
-<tr class=" "><td class="pl-rank">9</td><td class="team">Chelsea</td><td>15</td><td>7</td><td>2</td><td>6</td><td>3</td><td class="pl-pts">23</td></tr>
-<tr class=" "><td class="pl-rank">10</td><td class="team">Bournemouth</td><td>16</td><td>6</td><td>5</td><td>5</td><td>0</td><td class="pl-pts">23</td></tr>
-<tr class=" "><td class="pl-rank">11</td><td class="team">Aston Villa</td><td>15</td><td>5</td><td>7</td><td>3</td><td>4</td><td class="pl-pts">22</td></tr>
+<tr class="uecl "><td class="pl-rank">7</td><td class="team">Aston Villa</td><td>16</td><td>6</td><td>7</td><td>3</td><td>6</td><td class="pl-pts">25</td></tr>
+<tr class=" "><td class="pl-rank">8</td><td class="team">Newcastle United</td><td>16</td><td>7</td><td>4</td><td>5</td><td>4</td><td class="pl-pts">25</td></tr>
+<tr class=" "><td class="pl-rank">9</td><td class="team">Hull City</td><td>16</td><td>6</td><td>6</td><td>4</td><td>6</td><td class="pl-pts">24</td></tr>
+<tr class=" "><td class="pl-rank">10</td><td class="team">Chelsea</td><td>16</td><td>7</td><td>2</td><td>7</td><td>1</td><td class="pl-pts">23</td></tr>
+<tr class=" "><td class="pl-rank">11</td><td class="team">Bournemouth</td><td>16</td><td>6</td><td>5</td><td>5</td><td>0</td><td class="pl-pts">23</td></tr>
 <tr class=" "><td class="pl-rank">12</td><td class="team">Tottenham Hotspur</td><td>16</td><td>5</td><td>5</td><td>6</td><td>0</td><td class="pl-pts">20</td></tr>
 <tr class=" "><td class="pl-rank">13</td><td class="team">Nottingham Forest</td><td>16</td><td>4</td><td>6</td><td>6</td><td>-4</td><td class="pl-pts">18</td></tr>
 <tr class=" "><td class="pl-rank">14</td><td class="team">Everton</td><td>16</td><td>4</td><td>6</td><td>6</td><td>-5</td><td class="pl-pts">18</td></tr>
