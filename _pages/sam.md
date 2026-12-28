@@ -6,7 +6,7 @@ author_profile: true
 ---
 
 <!-- MANU_NOTE_START -->
-<p>As a huge Manchester United fan, I’m following the 2026–2027 season closely—currently, we sit <b>20th</b> in the Premier League.</p>
+<p>As a huge Manchester United fan, I’m following the 2026–2027 season closely—currently, we sit <b>17th</b> in the Premier League.</p>
 <!-- MANU_NOTE_END -->
 
 <!-- TABLE_START -->
@@ -39,7 +39,7 @@ author_profile: true
 <table class="pl-table">
 <thead><tr><th>Rank</th><th class="team">Team</th><th>PL</th><th>W</th><th>D</th><th>L</th><th>GD</th><th>PTS</th></tr></thead>
 <tbody>
-<tr class="ucl "><td class="pl-rank">1</td><td class="team">Arsenal</td><td>16</td><td>11</td><td>4</td><td>1</td><td>14</td><td class="pl-pts">37</td></tr>
+<tr class="ucl "><td class="pl-rank">1</td><td class="team">Arsenal</td><td>17</td><td>11</td><td>5</td><td>1</td><td>14</td><td class="pl-pts">38</td></tr>
 <tr class="ucl "><td class="pl-rank">2</td><td class="team">Manchester City</td><td>17</td><td>10</td><td>4</td><td>3</td><td>12</td><td class="pl-pts">34</td></tr>
 <tr class="ucl "><td class="pl-rank">3</td><td class="team">Brighton and Hove Albion</td><td>17</td><td>10</td><td>3</td><td>4</td><td>25</td><td class="pl-pts">33</td></tr>
 <tr class="ucl "><td class="pl-rank">4</td><td class="team">Liverpool</td><td>17</td><td>8</td><td>6</td><td>3</td><td>7</td><td class="pl-pts">30</td></tr>
@@ -51,14 +51,14 @@ author_profile: true
 <tr class=" "><td class="pl-rank">10</td><td class="team">Newcastle United</td><td>17</td><td>7</td><td>4</td><td>6</td><td>3</td><td class="pl-pts">25</td></tr>
 <tr class=" "><td class="pl-rank">11</td><td class="team">Tottenham Hotspur</td><td>17</td><td>6</td><td>5</td><td>6</td><td>1</td><td class="pl-pts">23</td></tr>
 <tr class=" "><td class="pl-rank">12</td><td class="team">Bournemouth</td><td>17</td><td>6</td><td>5</td><td>6</td><td>-1</td><td class="pl-pts">23</td></tr>
-<tr class=" "><td class="pl-rank">13</td><td class="team">Nottingham Forest</td><td>16</td><td>4</td><td>6</td><td>6</td><td>-4</td><td class="pl-pts">18</td></tr>
+<tr class=" "><td class="pl-rank">13</td><td class="team">Nottingham Forest</td><td>17</td><td>4</td><td>6</td><td>7</td><td>-6</td><td class="pl-pts">18</td></tr>
 <tr class=" "><td class="pl-rank">14</td><td class="team">Everton</td><td>17</td><td>4</td><td>6</td><td>7</td><td>-7</td><td class="pl-pts">18</td></tr>
 <tr class=" "><td class="pl-rank">15</td><td class="team">Sunderland</td><td>17</td><td>4</td><td>5</td><td>8</td><td>-9</td><td class="pl-pts">17</td></tr>
 <tr class=" "><td class="pl-rank">16</td><td class="team">Coventry City</td><td>17</td><td>5</td><td>1</td><td>11</td><td>-19</td><td class="pl-pts">16</td></tr>
-<tr class=" "><td class="pl-rank">17</td><td class="team">Fulham</td><td>17</td><td>2</td><td>7</td><td>8</td><td>-12</td><td class="pl-pts">13</td></tr>
-<tr class="rel "><td class="pl-rank">18</td><td class="team">Ipswich Town</td><td>17</td><td>3</td><td>4</td><td>10</td><td>-17</td><td class="pl-pts">13</td></tr>
-<tr class="rel "><td class="pl-rank">19</td><td class="team">Crystal Palace</td><td>16</td><td>3</td><td>3</td><td>10</td><td>-16</td><td class="pl-pts">12</td></tr>
-<tr class="rel highlight"><td class="pl-rank">20</td><td class="team">Manchester United</td><td>16</td><td>2</td><td>5</td><td>9</td><td>-14</td><td class="pl-pts">11</td></tr>
+<tr class=" highlight"><td class="pl-rank">17</td><td class="team">Manchester United</td><td>17</td><td>3</td><td>5</td><td>9</td><td>-12</td><td class="pl-pts">14</td></tr>
+<tr class="rel "><td class="pl-rank">18</td><td class="team">Fulham</td><td>17</td><td>2</td><td>7</td><td>8</td><td>-12</td><td class="pl-pts">13</td></tr>
+<tr class="rel "><td class="pl-rank">19</td><td class="team">Crystal Palace</td><td>17</td><td>3</td><td>4</td><td>10</td><td>-16</td><td class="pl-pts">13</td></tr>
+<tr class="rel "><td class="pl-rank">20</td><td class="team">Ipswich Town</td><td>17</td><td>3</td><td>4</td><td>10</td><td>-17</td><td class="pl-pts">13</td></tr>
 </tbody></table>
 <div class="pl-legend">
 <span class="pl-key"><span class="pl-dot pl-dot-ucl"></span>UEFA Champions League</span>
