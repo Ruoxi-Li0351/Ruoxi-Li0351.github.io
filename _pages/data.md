@@ -14,7 +14,7 @@ author_profile: true
 ### Conferences in the Future (I may attend)
 1. <a href="https://www.math.ucla.edu/~jmoraga/JapanCalifornia2027">Japan–California
 Algebraic Geometry Meeting</a>, Los Angeles, CA, USA, March 22–26, 2027.
-2. <a href="https://www.esi.ac.at/events/e621/">Workshop on Moduli Spaces of Sheaves, Enumerative Geometry, and Geometric Representation Theory</a>, University of Vienna, Austria, April 12-16, 2027.
+%% 2. <a href="https://www.esi.ac.at/events/e621/">Workshop on Moduli Spaces of Sheaves, Enumerative Geometry, and Geometric Representation Theory</a>, University of Vienna, Austria, April 12-16, 2027. %%
 3. <a href="https://franksottile.github.io/conferences/TAGS27/index.html">Texas Algebraic Geometry Symposium</a>, Texas A&M University, College Station, Texas, USA, April 16–18, 2027.
 4. <a href="https://www.mfo.de/www/activity/2721">Interactions between Algebraic Geometry and Noncommutative Algebra</a>, Mathematisches Forschungsinstitut Oberwolfach, Germany, May 23-28, 2027.
 5. <a href="https://sites.google.com/view/vbac-2027/home-page">VBAC 2027 - Interactions in the Geometry of Moduli Spaces</a>, ICTP, Trieste, Italy, May 23-28, 2027.
