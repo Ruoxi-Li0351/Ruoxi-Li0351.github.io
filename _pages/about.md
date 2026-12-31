@@ -13,7 +13,8 @@ redirect_from:
 
 - In Winter 2027, I will be teaching MATH 6A: Precalculus: An Introduction to Functions I and Math 11: Introduction to Discrete Structures.
 ### Upcoming Event:
-
+<a href="https://www.math.ucla.edu/~jmoraga/JapanCalifornia2027">Japan–California
+Algebraic Geometry Meeting</a>, Los Angeles, CA, USA, March 22–26, 2027.
 
 TRIVIA. There are at least two more Ruoxis working in algebraic geometry, both on the job market this fall (2026). **If you're looking to hire a Ruoxi, get in touch with them:**  
 <a href="https://sites.google.com/view/liruoxi"> Ruoxi Li at UIUC</a>  
